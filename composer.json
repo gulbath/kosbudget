@@ -79,6 +79,11 @@
         }
     },
     "config": {
+        "platform": {
+            "php": "8.3.0",
+            "ext-gd": "8.3.0",
+            "ext-zip": "1.21.1"
+        },
         "optimize-autoloader": true,
         "preferred-install": "dist",
         "sort-packages": true,
